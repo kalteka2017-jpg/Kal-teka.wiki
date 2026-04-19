@@ -1,0 +1,1 @@
+My vision is to become a successful and educated professional who contributes positively to society by using knowledge, integrity, and leadership skills to create meaningful change
