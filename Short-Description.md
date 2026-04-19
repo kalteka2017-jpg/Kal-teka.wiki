@@ -1,0 +1,1 @@
+I am a Grade 11 student from Buno Bedele with a strong commitment to education, personal growth, and future success. I am passionate about learning and aspire to become a responsible and impactful professional.
